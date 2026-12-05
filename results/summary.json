@@ -1,0 +1,139 @@
+{
+  "queue": {
+    "total_wait": 21,
+    "average_wait": 2.625,
+    "probability_wait": 0.875,
+    "average_system": 6.375,
+    "horizon": 30,
+    "utilization": 1.0,
+    "queue_area": 21,
+    "time_average_queue": 0.7
+  },
+  "lcg_ks": {
+    "period": 16,
+    "D_plus": 0.5625,
+    "D_minus": 0.0,
+    "D": 0.5625,
+    "critical": 0.565,
+    "reject": false
+  },
+  "exponential": [
+    1.1157177565710488,
+    6.931471805599453,
+    2.5541281188299534
+  ],
+  "mixture_service": 1.625189294977749,
+  "rejection": {
+    "c": 3,
+    "acceptance_probability": 0.3333333333333333,
+    "expected_uniforms": 6
+  },
+  "petri": {
+    "incidence_matrix": [
+      [
+        -1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        1
+      ]
+    ],
+    "reachable_markings": [
+      [
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    ]
+  },
+  "rule90": [
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ]
+  ],
+  "precision": {
+    "unrounded_n": 230.73610000000005,
+    "total_runs": 231,
+    "additional_runs": 191
+  }
+}
